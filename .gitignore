@@ -1,0 +1,26 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Klipper / Moonraker runtime files and backups
+printer-*.cfg
+*.bak
+*.log
+printer_data/
+moonraker.conf
+moonraker.secrets
+.moonraker.conf.bkp
+.theme/
+
+# Secrets - never commit these
+*.secrets
+secrets.*
+*.env
+*.pem
+*.key
+wifi*.txt
+
+# Klipper auto-saved block lives in printer.cfg; review before committing
