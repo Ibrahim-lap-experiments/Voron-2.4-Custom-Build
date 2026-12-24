@@ -146,7 +146,9 @@ Standard Voron arrangement with 6 mm belts. Manufacturer and part numbers are no
 flowchart LR
     AC[AC mains] --> PSU1[Mean Well 24 V / 350 W]
     AC --> PSU2[Mean Well 48 V / 100 W]
-    AC --> BED[Bed heater<br/>220 V AC, 750 W]
+    AC --> SSR[SSR]
+    SSR --> BED[Bed heater<br/>220 V AC, 750 W]
+    OCT -->|control signal, PA0| SSR
     PSU1 --> OCT[Octopus Pro V1.1]
     PSU1 --> EBB[EBB SB2209 CAN]
     OCT -->|CAN| EBB
