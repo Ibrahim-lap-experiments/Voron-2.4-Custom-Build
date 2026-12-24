@@ -106,7 +106,7 @@ Standard Voron arrangement with 6 mm belts. Manufacturer and part numbers are no
 | Toolhead | Voron Stealthburner |
 | Extruder | Clockwork 2 (CW2) |
 | Hotend | Trianglelab CHC X-L |
-| Nozzle | 0.4 mm |
+| Nozzle | 0.4 mm , 0.6 mm |
 | Part-cooling fan | 5015 radial |
 | Heatsink fan | Generic 4010 axial |
 | Extruder motor | LDO-36STH20-1004AHG (VRN), Rev B |
