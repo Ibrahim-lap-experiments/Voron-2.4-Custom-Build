@@ -245,22 +245,10 @@ Voron-2.4-Custom-Build/
 ├── README.md
 ├── config/
 │   ├── printer.cfg
-│   ├── macros/
-│   ├── hardware/
-│   ├── fans/
-│   └── sensors/
 ├── hardware/
 │   ├── BOM.md
 │   ├── modifications.md
 │   └── wiring/
-├── tuning/
-│   ├── input-shaper/
-│   ├── pressure-advance/
-│   └── extrusion/
-├── documentation/
-│   ├── installation.md
-│   ├── configuration-guide.md
-│   └── troubleshooting.md
 └── images/
     ├── printer/
     ├── toolhead/
@@ -299,6 +287,6 @@ Built on the open-source Voron Design project.
 
 <div align="center">
 
-**Last updated:** _YYYY-MM-DD_ · **License:** [GPL-3.0](LICENSE)
+**Last updated:** _2026-12-24_ · **License:** [GPL-3.0](LICENSE)
 
 </div>
