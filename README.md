@@ -97,6 +97,10 @@ Standard Voron arrangement with 6 mm belts. Manufacturer and part numbers are no
 
 ## Toolhead
 
+<div align="center">
+  <img src="images/toolhead/1.jpeg" width="500" alt="Stealthburner toolhead">
+</div>
+
 | Component | Configuration |
 |---|---|
 | Toolhead | Voron Stealthburner |
