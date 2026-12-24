@@ -97,12 +97,16 @@ Standard Voron arrangement with 6 mm belts. Manufacturer and part numbers are no
 
 ## Toolhead
 
+<div align="center">
+  <img src="images/toolhead/1.jpeg" width="500" alt="Stealthburner toolhead">
+</div>
+
 | Component | Configuration |
 |---|---|
 | Toolhead | Voron Stealthburner |
 | Extruder | Clockwork 2 (CW2) |
 | Hotend | Trianglelab CHC X-L |
-| Nozzle | 0.4 mm |
+| Nozzle | 0.4 mm , 0.6 mm |
 | Part-cooling fan | 5015 radial |
 | Heatsink fan | Generic 4010 axial |
 | Extruder motor | LDO-36STH20-1004AHG (VRN), Rev B |
@@ -142,7 +146,9 @@ Standard Voron arrangement with 6 mm belts. Manufacturer and part numbers are no
 flowchart LR
     AC[AC mains] --> PSU1[Mean Well 24 V / 350 W]
     AC --> PSU2[Mean Well 48 V / 100 W]
-    AC --> BED[Bed heater<br/>220 V AC, 750 W]
+    AC --> SSR[SSR]
+    SSR --> BED[Bed heater<br/>220 V AC, 750 W]
+    OCT -->|control signal, PA0| SSR
     PSU1 --> OCT[Octopus Pro V1.1]
     PSU1 --> EBB[EBB SB2209 CAN]
     OCT -->|CAN| EBB
@@ -239,22 +245,10 @@ Voron-2.4-Custom-Build/
 ├── README.md
 ├── config/
 │   ├── printer.cfg
-│   ├── macros/
-│   ├── hardware/
-│   ├── fans/
-│   └── sensors/
 ├── hardware/
 │   ├── BOM.md
 │   ├── modifications.md
 │   └── wiring/
-├── tuning/
-│   ├── input-shaper/
-│   ├── pressure-advance/
-│   └── extrusion/
-├── documentation/
-│   ├── installation.md
-│   ├── configuration-guide.md
-│   └── troubleshooting.md
 └── images/
     ├── printer/
     ├── toolhead/
@@ -293,6 +287,6 @@ Built on the open-source Voron Design project.
 
 <div align="center">
 
-**Last updated:** _YYYY-MM-DD_ · **License:** [GPL-3.0](LICENSE)
+**Last updated:** _2026-12-24_ · **License:** [GPL-3.0](LICENSE)
 
 </div>
